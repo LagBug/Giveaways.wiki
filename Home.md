@@ -1,4 +1,4 @@
-# Welcome to the Emailer wiki!
+# Welcome to the Giveaways wiki!
 Here you will find everything you need in order to get started with this plugin. You will find:
  - [Setting up](link)
  - [Commands & Permissions](https://github.com/LagBug/CaptchaX/wiki/Commands-&-Permissions)
